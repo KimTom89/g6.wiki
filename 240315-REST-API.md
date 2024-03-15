@@ -42,8 +42,12 @@
 #### 2. API 구조
    - URL
    - 디렉토리 구조
-   - 플러그인
+      - models 디렉토리? 기존 models.py와 헷갈릴 여지..
+   - 플러그인 형식
 #### 3. 입력/출력 데이터 형식
    - 기존 템플릿 형식과 다르게 제공해야할 내용 
        - 이전/다음글
        - 파일 업로드 등...
+#### 4. 문서화
+   - [아임포트 API](https://api.iamport.kr/)
+   - [Github API](https://docs.github.com/ko/rest/users/users?apiVersion=2022-11-28)
