@@ -1,6 +1,6 @@
 ### REST API
-[REST API 제대로 알고 사용하기](https://meetup.nhncloud.com/posts/92)
-
+   - [REST API 제대로 알고 사용하기](https://meetup.nhncloud.com/posts/92)
+---
 ### JWT
 #### 정의
    - [JWT (Json Web Token)의 구조와 사용하기](https://blog.bizspring.co.kr/%ED%85%8C%ED%81%AC/jwt-json-web-token-%EA%B5%AC%EC%A1%B0-%EC%82%AC%EC%9A%A9/)
@@ -26,5 +26,24 @@
    - DB에 저장된 Refresh Token을 비교해서 Access Token을 재발급
    - Access Token은 유효기간이 짧기 때문에 자주 재발급 해야한다. AccessToken 만료에 따른 자동으로 재발급 되는 로직을 개발 중
    - 
-
-#### 
+---
+### 회원(쪽지,스크랩,포인트 등)기능 및 게시판 API
+   - Swagger UI
+---
+### 기존 코드 개선
+   - 중복되는 로직을 어떻게 통합하면 좋을까? 
+       - 입출력 데이터 (Temaplte - Form/Template, API - Body/Json)
+          - 별개의 router를 사용
+       - 예외처리 (Temaplte - AlertException, API - HTTPException)
+          - `lib\member_lib.py` > Service 클래스 추가 및 예외처리를 상속받는 클래스
+----
+### 고민해야할 내용
+#### 1. API로 무엇을 제공하면 좋을지? 
+#### 2. API 구조
+   - URL
+   - 디렉토리 구조
+   - 플러그인
+#### 3. 입력/출력 데이터 형식
+   - 기존 템플릿 형식과 다르게 제공해야할 내용 
+       - 이전/다음글
+       - 파일 업로드 등...
